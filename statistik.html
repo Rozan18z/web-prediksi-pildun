@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistik - FIFA 2026 Pro Predictor</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Bootstrap 5 & Custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark glass-nav mb-4 mb-md-5 sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white tracking-wide" href="index.html">
+                <i class="fa-solid fa-futbol text-crimson me-2"></i>FIFA 2026
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="index.html"><i class="fa-solid fa-house me-1"></i> Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="jadwal.html"><i class="fa-solid fa-calendar-days me-1"></i> Jadwal</a></li>
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="16besar.html"><i class="fa-solid fa-sitemap me-1"></i> Bracket 16 Besar</a></li>
+                    <li class="nav-item"><a class="nav-link active text-crimson" href="statistik.html"><i class="fa-solid fa-chart-simple me-1"></i> Statistik</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mb-5">
+        <!-- Header & Ringkasan Metrik -->
+        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-3">
+            <h4 class="text-white fw-bold mb-0">
+                <i class="fa-solid fa-chart-pie text-crimson me-2"></i>Analisis Prediksi Global
+            </h4>
+            <div class="text-end">
+                <span class="text-muted small d-block">Total Partisipan</span>
+                <h5 class="text-bright-yellow fw-bold m-0">1,248 Analis</h5>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Grafik Bar Utama -->
+            <div class="col-12 col-lg-8">
+                <div class="glass-card p-4 rounded-4">
+                    <h6 class="text-white mb-4"><i class="fa-solid fa-trophy text-crimson me-2"></i>Tim Terfavorit Juara</h6>
+                    
+                    <!-- Inggris -->
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between text-white mb-2">
+                            <span><img src="https://flagcdn.com/w20/gb-eng.png" class="me-2">Inggris</span>
+                            <span class="fw-bold text-crimson">45%</span>
+                        </div>
+                        <div class="progress bg-dark" style="height: 12px;">
+                            <div class="progress-bar bg-crimson progress-bar-striped progress-bar-animated" style="width: 45%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Argentina -->
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between text-white mb-2">
+                            <span><img src="https://flagcdn.com/w20/ar.png" class="me-2">Argentina</span>
+                            <span class="fw-bold text-light">30%</span>
+                        </div>
+                        <div class="progress bg-dark" style="height: 12px;">
+                            <div class="progress-bar bg-secondary" style="width: 30%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Prancis -->
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between text-white mb-2">
+                            <span><img src="https://flagcdn.com/w20/fr.png" class="me-2">Prancis</span>
+                            <span class="fw-bold text-light">15%</span>
+                        </div>
+                        <div class="progress bg-dark" style="height: 12px;">
+                            <div class="progress-bar bg-secondary" style="width: 15%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kartu Metrik Tambahan (Elegan) -->
+            <div class="col-12 col-lg-4">
+                <div class="glass-card p-4 rounded-4 text-center h-100 d-flex flex-column justify-content-center">
+                    <h6 class="text-white mb-4"><i class="fa-solid fa-bolt text-crimson me-2"></i>Prediksi Tercepat</h6>
+                    <div class="py-3 border-bottom border-dark">
+                        <small class="text-muted text-uppercase">Negara Paling Sering Dipilih</small>
+                        <h4 class="text-white fw-bold mt-2">INGGRIS</h4>
+                    </div>
+                    <div class="py-3">
+                        <small class="text-muted text-uppercase">Akurasi Rata-rata</small>
+                        <h4 class="text-bright-yellow fw-bold mt-2">82.5%</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Lengkap 32 Besar - FIFA 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark glass-nav mb-4 mb-md-5 sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-white tracking-wide" href="index.html">
+            <i class="fa-solid fa-futbol text-crimson me-2"></i>FIFA 2026
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto fw-semibold">
+                <!-- Dashboard biasa -->
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="index.html">
+                        <i class="fa-solid fa-house me-1"></i> Dashboard
+                    </a>
+                </li>
+                <!-- Jadwal dibuat aktif dengan class 'active' dan warna crimon -->
+                <li class="nav-item">
+                    <a class="nav-link active text-crimson" href="jadwal.html">
+                        <i class="fa-solid fa-calendar-days me-1"></i> Jadwal
+                    </a>
+                </li>
+                <!-- Menu lainnya -->
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="16besar.html">
+                        <i class="fa-solid fa-sitemap me-1"></i> Bracket 16 Besar
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="statistik.html">
+                        <i class="fa-solid fa-chart-simple me-1"></i> Statistik
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <div class="container mb-5">
+        <h4 class="text-white fw-bold mb-4 border-bottom border-secondary pb-2">
+            <i class="fa-solid fa-calendar-check text-crimson me-2"></i>Jadwal Pertandingan 32 Besar (Resmi)
+        </h4>
+        
+        <div class="row g-3">
+            <script>
+                const matches = [
+                    { t1: "KANADA", i1: "ca", t2: "AFRIKA SELATAN", i2: "za", score: "1 - 0", status: "FT" },
+                    { t1: "BRASIL", i1: "br", t2: "JEPANG", i2: "jp", score: "2 - 1", status: "FT" },
+                    { t1: "JERMAN", i1: "de", t2: "PARAGUAY", i2: "py", score: "1(3)-1(4)", status: "FT" },
+                    { t1: "BELANDA", i1: "nl", t2: "MAROKO", i2: "ma", score: "1(2)-1(3)", status: "FT" },
+                    { t1: "PANTAI GADING", i1: "ci", t2: "NORWEGIA", i2: "no", score: "VS", status: "01/07 | 00:00" },
+                    { t1: "PRANCIS", i1: "fr", t2: "SWEDIA", i2: "se", score: "VS", status: "01/07 | 04:00" },
+                    { t1: "MEKSIKO", i1: "mx", t2: "EKUADOR", i2: "ec", score: "VS", status: "01/07 | 08:00" },
+                    { t1: "INGGRIS", i1: "gb-eng", t2: "RD KONGO", i2: "cd", score: "VS", status: "01/07 | 23:00" },
+                    { t1: "BELGIA", i1: "be", t2: "SENEGAL", i2: "sn", score: "VS", status: "02/07 | 03:00" },
+                    { t1: "AMERIKA", i1: "us", t2: "BOSNIA", i2: "ba", score: "VS", status: "02/07 | 07:00" },
+                    { t1: "SPANYOL", i1: "es", t2: "AUSTRIA", i2: "at", score: "VS", status: "03/07 | 02:00" },
+                    { t1: "PORTUGAL", i1: "pt", t2: "KROASIA", i2: "hr", score: "VS", status: "03/07 | 06:00" },
+                    { t1: "SWISS", i1: "ch", t2: "ALJAZAIR", i2: "dz", score: "VS", status: "03/07 | 10:00" },
+                    { t1: "MESIR", i1: "eg", t2: "AUSTRALIA", i2: "au", score: "VS", status: "04/07 | 01:00" },
+                    { t1: "ARGENTINA", i1: "ar", t2: "TANJUNG VERDE", i2: "cv", score: "VS", status: "04/07 | 05:00" },
+                    { t1: "KOLOMBIA", i1: "co", t2: "GHANA", i2: "gh", score: "VS", status: "04/07 | 08:30" }
+                ];
+
+                matches.forEach(m => {
+                    document.write(`
+                        <div class="col-12 col-md-6 col-lg-3">
+                            <div class="glass-card p-3 rounded-4 text-center h-100">
+                                <span class="badge ${m.status === 'FT' ? 'bg-danger' : 'bg-dark'} mb-2">${m.status}</span>
+                                <div class="d-flex justify-content-between align-items-center px-1">
+                                    <div style="width:40%"><img src="https://flagcdn.com/w40/${m.i1}.png" width="35" class="mb-1 rounded"><h6 class="text-white small">${m.t1}</h6></div>
+                                    <span class="text-crimson fw-bold fs-6">${m.score}</span>
+                                    <div style="width:40%"><img src="https://flagcdn.com/w40/${m.i2}.png" width="35" class="mb-1 rounded"><h6 class="text-white small">${m.t2}</h6></div>
+                                </div>
+                            </div>
+                        </div>
+                    `);
+                });
+            </script>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

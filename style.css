@@ -1,0 +1,134 @@
+/* ==========================================================================
+   PREMIUM MODERN THEME: Midnight Black & Crimson Red (High Contrast)
+   ========================================================================== */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0a0a0a;
+    background-image: radial-gradient(circle at top right, #1a1a1a, #0a0a0a);
+    min-height: 100vh;
+    color: #ffffff !important; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Aksentuasi Warna Crimson Red Menyala */
+.text-crimson {
+    color: #ff3b30 !important;
+}
+.bg-crimson {
+    background-color: #DA291C !important;
+}
+.hover-crimson:hover {
+    color: #ff3b30 !important;
+    transition: color 0.3s ease;
+}
+
+/* Aksen Kuning Cerah untuk Angka Skor */
+.text-bright-yellow {
+    color: #fff200 !important;
+    text-shadow: 0 0 10px rgba(255, 242, 0, 0.4);
+}
+
+/* Tombol Premium */
+.btn-crimson {
+    background: #DA291C;
+    color: #ffffff !important;
+    border: none;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+.btn-crimson:hover {
+    background: #B01E14;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(218, 41, 28, 0.4);
+    color: #ffffff !important;
+}
+
+/* Efek Kaca (Glassmorphism) */
+.glass-nav {
+    background: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Desain Form Input */
+.premium-input {
+    background: rgba(0, 0, 0, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: #ffffff !important;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+.premium-input::placeholder {
+    color: #b0b0b0 !important;
+}
+.premium-input:focus {
+    border-color: #ff3b30 !important;
+    box-shadow: 0 0 0 0.25rem rgba(218, 41, 28, 0.3) !important;
+}
+.premium-input option {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.form-label, label {
+    color: #f8f9fa !important;
+    font-weight: 500;
+}
+
+.text-muted, small {
+    color: #cbd5e1 !important; 
+}
+
+/* ==========================================================================
+   PERBAIKAN WARNA TABEL (Tembus Pandang)
+   ========================================================================== */
+.premium-table, 
+.premium-table tbody tr, 
+.premium-table th, 
+.premium-table td {
+    background-color: transparent !important; 
+    color: #ffffff !important; 
+}
+
+.premium-table thead th {
+    color: #f8f9fa !important;
+    font-weight: 600;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+.premium-table tbody tr {
+    transition: all 0.2s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.premium-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    transform: translateX(3px);
+}
+
+/* Lingkaran Foto Profil Bulat */
+.avatar-img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #DA291C;
+    display: inline-block;
+}
+
+.tracking-wide {
+    letter-spacing: 1.5px;
+}
+.border-dashed {
+    border-style: dashed !important;
+}

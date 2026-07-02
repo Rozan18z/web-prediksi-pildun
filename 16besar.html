@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagan Knockout - FIFA 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark glass-nav mb-4 mb-md-5 sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white tracking-wide" href="index.html">
+                <i class="fa-solid fa-futbol text-crimson me-2"></i>FIFA 2026
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="index.html"><i class="fa-solid fa-house me-1"></i> Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="jadwal.html"><i class="fa-solid fa-calendar-days me-1"></i> Jadwal</a></li>
+                    <li class="nav-item"><a class="nav-link active text-crimson" href="16besar.html"><i class="fa-solid fa-sitemap me-1"></i> Bracket 16 Besar</a></li>
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="statistik.html"><i class="fa-solid fa-chart-simple me-1"></i> Statistik</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mb-5">
+        <h4 class="text-white fw-bold mb-2 border-bottom border-secondary pb-2">
+            <i class="fa-solid fa-sitemap text-crimson me-2"></i>Interactive Visual Bracket
+        </h4>
+        <p class="text-muted small mb-4"><i class="fa-solid fa-mobile-screen-button me-1"></i> Slot bertanda "?" akan terisi otomatis setelah pertandingan selesai.</p>
+        
+        <div class="table-responsive py-3 custom-scrollbar">
+            <div class="d-flex text-center py-2" style="min-width: 1000px; height: 450px;">
+                
+                <!-- KOLOM 1: ROUND OF 16 -->
+                <div class="d-flex flex-column justify-content-between flex-grow-1 h-100" style="width: 220px;">
+                    <h6 class="text-crimson fw-bold tracking-wide small mb-1">ROUND OF 16</h6>
+                    <div class="glass-card p-2 rounded-3 text-white fw-semibold d-flex justify-content-between align-items-center"><span><img src="https://flagcdn.com/w40/br.png" width="24" class="me-2 rounded-1">BRA</span><span class="text-crimson small">VS</span><span>JPN<img src="https://flagcdn.com/w40/jp.png" width="24" class="ms-2 rounded-1"></span></div>
+                    <div class="glass-card p-2 rounded-3 text-white fw-semibold d-flex justify-content-between align-items-center"><span><img src="https://flagcdn.com/w40/de.png" width="24" class="me-2 rounded-1">GER</span><span class="text-crimson small">VS</span><span>PAR<img src="https://flagcdn.com/w40/py.png" width="24" class="ms-2 rounded-1"></span></div>
+                    <div class="glass-card p-2 rounded-3 text-white fw-semibold d-flex justify-content-between align-items-center"><span><img src="https://flagcdn.com/w40/nl.png" width="24" class="me-2 rounded-1">NED</span><span class="text-crimson small">VS</span><span>MAR<img src="https://flagcdn.com/w40/ma.png" width="24" class="ms-2 rounded-1"></span></div>
+                    <div class="glass-card p-2 rounded-3 text-white fw-semibold d-flex justify-content-between align-items-center"><span><img src="https://flagcdn.com/w40/fr.png" width="24" class="me-2 rounded-1">FRA</span><span class="text-crimson small">VS</span><span>SWE<img src="https://flagcdn.com/w40/se.png" width="24" class="ms-2 rounded-1"></span></div>
+                </div>
+
+                <div class="d-flex flex-column justify-content-around px-3 text-muted h-100 pt-4 pb-2"><i class="fa-solid fa-chevron-right"></i><i class="fa-solid fa-chevron-right"></i></div>
+
+                <!-- KOLOM 2: QUARTER FINALS (Slot Kosong) -->
+                <div class="d-flex flex-column justify-content-around flex-grow-1 h-100 pt-3 pb-3" style="width: 220px;">
+                    <h6 class="text-crimson fw-bold tracking-wide small mb-n3 mt-n4">QUARTER FINALS</h6>
+                    <div class="glass-card p-3 rounded-3 text-white border border-secondary border-dashed" style="border-style: dashed !important;">
+                        <i class="fa-solid fa-question text-muted"></i><br><span class="text-muted small">Tunggu Pemenang</span>
+                    </div>
+                    <div class="glass-card p-3 rounded-3 text-white border border-secondary border-dashed" style="border-style: dashed !important;">
+                        <i class="fa-solid fa-question text-muted"></i><br><span class="text-muted small">Tunggu Pemenang</span>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-column justify-content-center px-3 text-muted h-100"><i class="fa-solid fa-chevron-right"></i></div>
+
+                <!-- KOLOM 3: SEMI FINALS (Slot Kosong) -->
+                <div class="d-flex flex-column justify-content-center flex-grow-1 h-100" style="width: 220px;">
+                    <h6 class="text-crimson fw-bold tracking-wide small mb-3">SEMI FINALS</h6>
+                    <div class="glass-card p-4 rounded-3 text-white border border-dashed" style="border: 2px dashed #DA291C !important; background: rgba(0,0,0,0.2);">
+                        <i class="fa-solid fa-question text-crimson d-block fs-3 mb-2"></i>
+                        <span class="fw-semibold text-muted">Slot Kosong</span>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-column justify-content-center px-3 text-muted h-100"><i class="fa-solid fa-chevron-right"></i></div>
+
+                <!-- KOLOM 4: FINAL (Slot Kosong) -->
+                <div class="d-flex flex-column justify-content-center flex-grow-1 h-100" style="width: 240px;">
+                    <h6 class="text-bright-yellow fw-bold tracking-wide small mb-3">GRAND FINAL</h6>
+                    <div class="glass-card p-4 rounded-3 text-white fw-bold shadow-lg border border-dashed" style="background: rgba(218, 41, 28, 0.1); border: 2px dashed #DA291C !important;">
+                        <i class="fa-solid fa-trophy text-muted d-block mb-3" style="font-size: 3rem;"></i> 
+                        <span class="text-uppercase tracking-wide fs-6 text-muted">Menanti Juara</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

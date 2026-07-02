@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FIFA 2026 Pro Predictor</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Bootstrap 5 & Custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigasi Utama -->
+    <nav class="navbar navbar-expand-lg navbar-dark glass-nav mb-4 mb-md-5 sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white tracking-wide" href="index.html">
+                <i class="fa-solid fa-futbol text-crimson me-2"></i>FIFA 2026
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link active text-crimson" href="index.html"><i class="fa-solid fa-house me-1"></i> Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="jadwal.html"><i class="fa-solid fa-calendar-days me-1"></i> Jadwal</a></li>
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="16besar.html"><i class="fa-solid fa-sitemap me-1"></i> Bracket 16 Besar</a></li>
+                    <li class="nav-item"><a class="nav-link text-light hover-crimson" href="statistik.html"><i class="fa-solid fa-chart-simple me-1"></i> Statistik</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Utama -->
+    <div class="container mb-5">
+        <div class="row g-4 g-lg-5">
+            
+            <!-- FORM INPUT -->
+            <div class="col-12 col-lg-5">
+                <div class="glass-card p-4 rounded-4">
+                    <h5 class="text-white fw-bold mb-4 border-bottom border-secondary pb-2">
+                        <i class="fa-solid fa-pen-to-square text-crimson me-2"></i>Input Prediksi
+                    </h5>
+                    <form id="premiumForm">
+                        <div class="mb-3">
+                            <label class="form-label text-uppercase tracking-wide small">Nama Analis</label>
+                            <input type="text" class="form-control premium-input" id="userName" placeholder="Masukkan nama Anda" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label text-uppercase tracking-wide small">Foto Profil (Gambar)</label>
+                            <input type="file" class="form-control premium-input" id="userAvatar" accept="image/*">
+                        </div>
+                        
+                        <label class="form-label text-uppercase tracking-wide small mb-2">Pilih Pertandingan</label>
+                        <div class="row mb-3 align-items-center">
+                            <div class="col">
+                                <select class="form-select premium-input" id="team1Select" required>
+                                    <option value="" selected disabled>Tim Kandang</option>
+                                </select>
+                            </div>
+                            <div class="col-auto text-center px-1">
+                                <span class="text-crimson fw-bold fs-6">VS</span>
+                            </div>
+                            <div class="col">
+                                <select class="form-select premium-input" id="team2Select" required>
+                                    <option value="" selected disabled>Tim Tandang</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row mb-4 align-items-center text-center">
+                            <div class="col">
+                                <input type="number" class="form-control premium-input text-center fs-4 fw-bold" id="score1" placeholder="0" min="0" required>
+                            </div>
+                            <div class="col-2 text-muted fw-bold small">SKOR</div>
+                            <div class="col">
+                                <input type="number" class="form-control premium-input text-center fs-4 fw-bold" id="score2" placeholder="0" min="0" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label text-uppercase tracking-wide small">Prediksi Juara Dunia 🏆</label>
+                            <select class="form-select premium-input" id="worldChampion" required>
+                                <option value="" selected disabled>-- Pilih Negara Juara --</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-crimson w-100 py-2 fw-bold text-uppercase tracking-wide">
+                            <i class="fa-solid fa-paper-plane me-2"></i>Kirim Prediksi
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- LEADERBOARD TABEL -->
+            <div class="col-12 col-lg-7">
+                <div class="glass-card p-4 rounded-4 h-100">
+                    <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-2">
+                        <h5 class="text-white fw-bold mb-0">
+                            <i class="fa-solid fa-ranking-star text-crimson me-2"></i>Live Leaderboard
+                        </h5>
+                        <!-- Tombol Reset Manual -->
+                        <button id="resetBtn" class="btn btn-sm btn-outline-danger">
+                            <i class="fa-solid fa-trash-can"></i> Reset
+                        </button>
+                    </div>
+                    
+                    <div class="table-responsive">
+                        <table class="table table-borderless premium-table align-middle">
+                            <thead>
+                                <tr>
+                                    <th class="text-uppercase small tracking-wide">Analis</th>
+                                    <th class="text-uppercase small tracking-wide">Match</th>
+                                    <th class="text-uppercase small tracking-wide text-center">Skor</th>
+                                    <th class="text-uppercase small tracking-wide">Juara</th>
+                                </tr>
+                            </thead>
+                            <tbody id="leaderboardBody">
+                                <!-- Data di-render lewat script.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script Utama -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
